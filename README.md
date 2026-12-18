@@ -205,13 +205,6 @@ The frontend will start at `http://localhost:5173`.
 
 ---
 
-## Screenshots
-
-- _Home & Catalog View_ — `[Add screenshot after production verification]`
-- _Search & Genre Discovery_ — `[Add screenshot after production verification]`
-- _Artist Studio & Upload Modal_ — `[Add screenshot after production verification]`
-
----
 
 ## Author
 
