@@ -9,7 +9,7 @@ Listeners can browse and stream uploaded tracks, search by title/artist/genre, a
 ## Live Deployment
 
 - **Frontend (GitHub Pages):** https://kurupashwin482-web.github.io/Spotify-Clone/
-- **Backend API (Render Web Service):** _Pending Render deployment URL (`spotify-clone-backend`)_
+- **Backend API (Render Web Service):** https://spotify-clone-backend-iofg.onrender.com
 - **GitHub Repository:** https://github.com/kurupashwin482-web/Spotify-Clone
 
 ---
